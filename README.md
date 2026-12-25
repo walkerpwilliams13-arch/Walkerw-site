@@ -1,3 +1,3 @@
 # walkerw.xyz
 
-One page. Everything, including the lettering, is in `index.html`.
+Edit `source/src.html`, then run `python3 gen.py` inside `source/` to rebuild `index.html`. Needs `pip install segno python-barcode`.

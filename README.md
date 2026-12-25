@@ -1,3 +1,3 @@
 # walkerw.xyz
 
-Edit `source/src.html`, then run `python3 gen.py` inside `source/` to rebuild `index.html`. Needs `pip install python-barcode`.
+One self-contained page. Edit `index.html` directly: colors are the variables at the top of the style block, the scrolling strip is built by `strip()` in the script.
